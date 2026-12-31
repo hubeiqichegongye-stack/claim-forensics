@@ -69,3 +69,11 @@ name where your agent supports that, for example `/claim-forensics`.
 ## License
 
 MIT. Use it, share it, improve it. Attribution appreciated, not required.
+
+## 不装 skill 也能用 / No-install usage
+
+不想安装的话，把下面这段复制发给你的 AI 助手（豆包、Kimi、ChatGPT、Claude 等都可以），再把要核查的文章或主张发给它，它会照着九步执行：
+
+> 请用「信息甄别九步法」帮我核查下面这篇文章/主张，一步都不要跳：1. 拆主张：把核心主张拆成可验证的小主张，标出情绪词和绝对化表述；2. 溯源头：找到最早出处，判断是亲历、转述还是拼凑；3. 分信源：官方/财报/平台真实交易价为一级，媒体报道为二级，自媒体说法为三级，每条结论标注信源等级；4. 查需求格局：这件事的真实需求、竞争格局和已有玩家；5. 算账：把收入、成本、价格逐项算清，和市场真实价格对比；6. 查获客、信任、交付、合规：文章没说的硬骨头在哪；7. 找反方：主动找失败案例和反对证据；8. 落到我身上：结合我的情况（城市、英语、资金、时间）判断适不适合我；9. 下结论：给每条主张打分（成立/部分成立/夸大/不成立/无法验证），说明哪些没查到、不要编造。
+
+If you don't want to install the skill, copy the prompt above to any AI assistant together with the article or claim you want checked.
